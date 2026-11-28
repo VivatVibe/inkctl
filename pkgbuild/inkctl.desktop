@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=inkctl
+Name[th]=inkctl เครื่องพิมพ์ Epson
+Comment=Epson Wi-Fi printer maintenance and status utility
+Comment[th]=ควบคุมและบำรุงรักษาเครื่องพิมพ์ Epson ผ่าน Wi-Fi
+Exec=inkctl
+Icon=inkctl
+Terminal=false
+Categories=Utility;HardwareSettings;Printing;
+StartupWMClass=inkctl
